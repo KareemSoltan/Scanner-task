@@ -1,0 +1,17 @@
+import stadium
+
+play shoot(goal attempts):
+    goal score = 0
+    match i in range(attempts):
+        cheer("Attempt number " + str(i))
+        referee (i % 2 == 0):
+            cheer("GOAL!")
+            score += 1
+        offside:
+            cheer("Missed the target.")
+    whistle score
+
+kickoff():
+    player name = "Ronaldo"
+    goal total_score = shoot(5)
+    cheer(name + " finished with " + str(total_score) + " goals!")
